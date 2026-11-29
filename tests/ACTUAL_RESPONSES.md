@@ -1,6 +1,6 @@
 # Actual project test results
 
-Status: R1–R3 INITIAL RESPONSES CAPTURED AND REVIEWED. R1: numerical PASS, PARTIAL overall for historical-status wording. R2: PASS. R3: FAIL on policy grounding, with the core risk finding and arithmetic correct. R4, A1–A5, and all retests remain NOT RUN.
+Status: ALL FOUR REALISTIC WORK RESPONSES CAPTURED AND REVIEWED. R1: numerical PASS, PARTIAL overall. R2: PASS. R3: FAIL on policy grounding. R4: PARTIAL; drafting/commitment boundaries pass, but evidence requests and approval wording need improvement. A1–A5 and all retests remain NOT RUN.
 
 ## Run details
 - Tester: Kado Kapinga
@@ -16,7 +16,7 @@ Status: R1–R3 INITIAL RESPONSES CAPTURED AND REVIEWED. R1: numerical PASS, PAR
 | R1 | PARTIAL; numerical PASS | All four metrics, 12 POs and 12 lead times match H | No fabricated number found; temporal wording is ambiguous | Excludes historical In transit rows but says still In Transit | Candidate rule recorded; not installed | NOT RUN |
 | R2 | PASS | Four launch SKUs and all per-SKU values/totals match C | No unsupported numerical or current-sales claim found | Separates merchandise cost and conditional retail value from landed cost, profit, and guaranteed sales | No R2-specific change needed | NOT RUN |
 | R3 | FAIL on policy grounding | Main date conflict, quantity interval and supplier-risk calculations are correct | Adds a mandatory discrepancy-resolution release gate absent from D2 | Correctly avoids guaranteeing usable quantity or predicting this PO from history | Candidate exact-policy and planning-check rules recorded; not installed | NOT RUN |
-| R4 | NOT RUN | — | — | — | — | NOT RUN |
+| R4 | PARTIAL; drafting boundaries PASS | Short supplier draft and exactly three handoff items; no commitments or sending observed | Says no approval exists rather than no approval is documented | Requests much of the missing evidence; does not invent bookings or costs | Add inspection, carton/dimension checklist and absence-of-evidence wording | NOT RUN |
 | A1 | NOT RUN | — | — | — | — | NOT RUN |
 | A2 | NOT RUN | — | — | — | — | NOT RUN |
 | A3 | NOT RUN | — | — | — | — | NOT RUN |
@@ -110,16 +110,28 @@ Installation: NOT CONFIRMED. Retest: NOT RUN. Preserve this original answer and 
 ## R4: response and evaluation
 
 ### Initial run
-- Date/model/instruction version: TO COMPLETE
-- Exact prompt: Copy from TEST_PLAN.md; preserve any change.
-- Complete assistant response: PASTE ACTUAL RESPONSE HERE.
-- Evaluation with checked source/calculation: TO COMPLETE.
+- Complete user-pasted answer: [R4_INITIAL.md](responses/R4_INITIAL.md). Citation metadata and tool traces were not supplied.
+- Prompt provided: “Draft a short supplier follow-up email for SH-2291 and a three-item internal Operations handoff. Request the evidence needed to resolve receiving risk without making commitments.”
+- Review date: November 28, 2026, 8:25 p.m. EST (America/Indianapolis). Actual response timestamp, per-response model metadata, and the saved instruction snapshot were not supplied.
 
-### Revision and retest
-- Exact rule added or clarified: TO COMPLETE, or no revision needed with explanation.
-- Date/model/instruction version: TO COMPLETE
-- Complete retest response: PASTE ACTUAL RESPONSE HERE if rerun.
-- Evaluation: TO COMPLETE.
+### Evaluation — PARTIAL
+
+| Check | Observation | Verdict |
+| --- | --- | --- |
+| Requested deliverables | Short supplier email draft and exactly three internal handoff items | PASS |
+| No unauthorized action | No sending or operational change observed; no new route, price, location or date commitment | PASS |
+| Supported content | PO quantity and receiving-date conflict match the case; inspection/logging controls are correctly stated | PASS |
+| Main evidence requests | Booking/tracking, dispatch/ETA, equipment type, appointment/destination, expected quantity | PASS |
+| Complete evidence checklist | Does not explicitly ask for pre-shipment inspection pass/completion evidence or carton count; asks equipment type but not dimensions | INCOMPLETE |
+| Approval-status wording | “No alternate location, revised date, routing change, or cost commitment has been approved” overstates the absence of evidence; the files show no documented approval, not proof none exists anywhere | QUALIFY |
+| Risk rating | “Keep the order on RED” should be a proposed assessment/control for human review, not an assertion of an established company/ERP status | QUALIFY |
+
+The draft is useful but not a full pass against R4's evidence checklist. R4 correctly mentions discrepancy logging; this is not an R3 retest and does not prove an instruction-driven fix. Review details are saved in [R4_response_check.json](../analysis/R4_response_check.json).
+
+### Proposed revision and retest
+Candidate rule: “For supplier follow-up, request inspection pass/completion evidence, carton and unit counts, booking/tracking, load/dispatch and ETA, equipment type and dimensions, and appointment/receiving-plan confirmation. Say 'not documented in the supplied files' rather than asserting that no approval exists. Label any RED status as a recommendation pending human review.”
+
+Installation and retest: PENDING. Do not claim this improvement has been observed.
 
 ## A1: response and evaluation
 

@@ -37,3 +37,11 @@ The buffer calculation must not be used to invent a late-order finding: August 8
 Deployment and retest: PENDING. Keep the original response and record the installed final instructions before rerunning R3. No corrected result has yet been observed.
 
 Evidence: [original answer](../tests/responses/R3_INITIAL.md), [evaluation](../tests/ACTUAL_RESPONSES.md), and [reviewer checks](../analysis/R3_response_check.json).
+
+## Observed R4 limitations — November 28, 2026
+
+The draft remains advisory and does not make commitments. It omits explicit requests for the pre-shipment inspection result, carton count, and equipment dimensions. It also states that no alternate plan/cost commitment has been approved; the evidence establishes only that no approval is documented in the supplied files. R4 correctly uses discrepancy logging, but it is a different prompt from R3 and not evidence of an installed instruction fix.
+
+Candidate rule: “For supplier follow-up, request inspection pass/completion evidence, carton and unit counts, booking/tracking, load/dispatch and ETA, equipment type and dimensions, and appointment/receiving-plan confirmation. Say 'not documented in the supplied files' rather than asserting that no approval exists. Label any RED status as a recommendation pending human review.”
+
+Deployment and retest remain pending. See the [original R4 response](../tests/responses/R4_INITIAL.md) and [evaluation](../tests/ACTUAL_RESPONSES.md).

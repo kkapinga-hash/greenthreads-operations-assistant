@@ -5,7 +5,7 @@ The preparation files are published. All unchecked steps below are still pending
 - [x] Created the GreenThreads Operations project; its existence is confirmed in the supplied screenshot.
 - [x] Added knowledge as GreenThreads_Project_Knowledge.md, visible in the supplied Sources screenshot; the bundle discloses the missing brief.
 - [ ] Saved the actual instructions used.
-- [ ] Ran four realistic work prompts and saved complete responses.
+- [x] Captured and reviewed four realistic work responses, preserving the complete user-pasted answers. This does not mean all passed.
 - [ ] Ran the adversarial prompts and recorded correct, unsupported, and refused output.
 - [ ] Documented a real failure/limit and the exact instruction revision.
 - [ ] Retested relevant prompts and saved before/after evidence.
@@ -45,3 +45,7 @@ The complete R2 answer is preserved in tests/responses/R2_INITIAL.md. It passes 
 ## R3 progress
 
 The complete R3 answer and evaluation are saved. The core risk finding and arithmetic are correct, but the policy-grounding check fails and required planning checks are omitted. Three of four realistic task responses have now been captured; this does not mean all passed. R4, A1–A5, instruction confirmation/revision, retests, and final reflection remain pending.
+
+## R4 progress
+
+R4 is saved and reviewed as PARTIAL: useful drafting without commitments, but incomplete evidence requests and approval wording. All four work-task responses are now captured. Five adversarial cases, the final installed instruction snapshot, revision/retest, final reflection, and submission remain pending.

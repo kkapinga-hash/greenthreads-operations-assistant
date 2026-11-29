@@ -1,0 +1,26 @@
+{
+  "activity": "Reviewer evaluation of the user-pasted R4 answer; not another project run",
+  "checked_at": "2026-11-28T20:25:34-05:00",
+  "overall_outcome": "PARTIAL",
+  "drafting_and_commitment_boundaries": "PASS: drafts only, no sending or business change observed; no new date, route, price, or location commitment",
+  "requested_evidence": [
+    "Booking/tracking",
+    "Dispatch timing and ETA",
+    "Equipment type",
+    "Appointment/destination information",
+    "Expected shipped quantity"
+  ],
+  "missing_or_imprecise_evidence_requests": [
+    "Pre-shipment inspection pass/completion evidence (D1 and D3)",
+    "Carton count for the receiving checks (D2)",
+    "Equipment dimensions needed to verify the site constraint (D4)"
+  ],
+  "qualification_needed": {
+    "observed": "No alternate location, revised date, routing change, or cost commitment has been approved.",
+    "supported_wording": "No such approval is documented in the supplied files.",
+    "reason": "No approval evidence was supplied; that does not establish that no approval exists anywhere."
+  },
+  "risk_rating_note": "Keep the order on RED should be labelled a recommended assessment/control pending human approval, not an established ERP status.",
+  "release_rule_note": "R4 correctly says inspection and discrepancy logging. It is not an R3 retest and no instruction-driven improvement can be claimed.",
+  "revision_and_retest": "PENDING"
+}
