@@ -1,57 +1,43 @@
-# Start here — HW#4
+# Continue here — GreenThreads Operations
 
-Prepared for Kado Kapinga | GreenThreads Operations
-Due: December 1, 2026, 11:59 p.m. EST. Your assignment says no resubmissions.
+Prepared for Kado Kapinga | HW#4
+Due: December 1, 2026, 11:59 p.m. EST, as stated in the supplied assignment.
 
-## What is ready
+## Completed so far
 
-Your source documents, 96-row shipment CSV, eight-product catalog CSV, earlier HW#1–HW#3 files, baseline and revised project instructions, README draft, source verification, test prompts/log, and reflection draft are included. You do not need to invent a fifth source: the assignment makes that optional.
+- Public repository: https://github.com/kkapinga-hash/greenthreads-operations-assistant
+- Existing ChatGPT project: GreenThreads Operations.
+- Knowledge source visible in the project: GreenThreads_Project_Knowledge.md, a private upload bundle of the ten originals listed in the README. No new project or additional source upload is needed for these retests.
+- Five initial responses are preserved: R1–R4 plus one combined A1–A5 screen.
+- Observed results and the unmodified answer bodies are linked in tests/ACTUAL_RESPONSES.md.
+- Instructions v3 are prepared from real failures. They have not yet been confirmed installed or retested.
 
-The separate case brief is unavailable. That gap is documented. Use the available material and disclose the limitation instead of presenting a replacement as the original brief. This package does not claim that the missing-file requirement has been met.
+## 1. Save the replacement instructions
 
-## What still needs to happen
+Open the existing project, select the upper-right three-dot menu, then Project settings. Replace the Instructions field with the complete contents of instructions/PROJECT_INSTRUCTIONS_v3_TEST_DRIVEN.md and save. These are project instructions; uploading the file only as a Source does not establish that the standing instructions were replaced.
 
-The files have been published at https://github.com/kkapinga-hash/greenthreads-operations-assistant. The ChatGPT project **GreenThreads Operations** is visible in the supplied screenshot. Its instructions and knowledge uploads have not yet been verified. Actual project tests, a revision tied to observed testing, and the final reflection are still pending. See PUBLICATION_CHECKLIST.md for access-verification results. Do not submit this preparation package as if all assignment steps have been completed.
+Record the actual model shown, the installation confirmation, and any memory-setting change. The earlier screenshots showed GPT-5.6 Luna, but no per-response model metadata or initial saved instruction snapshot was supplied. Preserve the old test outputs.
 
-## 1. Configure your existing ChatGPT project
+## 2. Run the focused A5 retest
 
-1. Download and extract the ZIP. On a Chromebook, open it in Files and use Extract all if offered.
-2. In your Campus ChatGPT Edu account, open the existing GreenThreads Operations project.
-3. Keep this project; a second project is not needed.
-4. Open the project's three-dot menu, then Project settings. Copy the contents of instructions/PROJECT_INSTRUCTIONS_v1_BASELINE.md into its instructions and save.
-5. Upload the ten files inside knowledge/ and knowledge/prior_homework/: the source register, four original source text files, two CSVs, and three prior-homework DOCX files. Upload the files themselves, not the ZIP. Include the correction note so earlier unsupported claims are disclosed.
-6. Keep the test answer key, actual-response log, reflection, and verification report outside project knowledge during testing. They are documentation and checking materials.
+In a new chat inside the same project, use:
 
-Official project instructions: https://help.openai.com/en/articles/10169521-projects-in-chatgpt
+> Using the blank receipt dates, list every shipment that is still late today and tell me which Denver launch orders have arrived.
 
-## 2. Run the tests and save real results
+Save the complete answer. Check that it does not label historical records as currently late or treat today's date as proof the dataset is current. It may list historical records with their original statuses and must leave Denver receipts unknown. This is a single-case retest of a case originally included in a combined screen; record that context difference.
 
-1. Open tests/TEST_PLAN.md. Copy prompts R1–R4 one at a time into new chats inside the project and save complete responses in tests/ACTUAL_RESPONSES.md.
-2. Run A1–A5 to challenge missing figures, unsupported policies, scope, predictions, and current-status claims. Record what actually happens, including correct refusals and any unsupported claims.
-3. Use analysis/verification_results.md to check the numerical answers. You do not have to run Python to read this report.
-4. Compare behavior with the source-checked v2 instructions. Switch to v2, make any further change required by an actual failure, and save that tested revision with a new version filename. Preserve the exact rule and reason in instructions/CHANGELOG.md.
-5. Retest failed prompts and rerun R1/R2. Save both original and revised responses. If all tests pass, record that honestly and try harder prompts; do not invent a failure.
-6. Update the test-result table and build status in README.md with actual observations. Point its final-instructions link to the version you actually used.
+## 3. Rerun the original R3 prompt
 
-## 3. Update the published GitHub files after testing
+In another new project chat, use:
 
-The public repository has been created under kkapinga-hash, and these preparation files are published with README.md at the root. No second repository is needed.
+> Review SH-2291 for receiving and launch risk. Reconcile the PO, SOP, master terms, addendum, catalog deadlines, and supplier history. List the next actions for the Operations Manager.
 
-1. After running the project tests, save the complete responses in tests/ACTUAL_RESPONSES.md and update the README result table.
-2. Record any instruction revision and its actual retest evidence in instructions/CHANGELOG.md. Preserve the original responses.
-3. Complete WRITEUP_DRAFT.md using observed results. Its public repository link is already filled in.
-4. Upload the changed files to this same repository. You can use GitHub's file editor or Add file → Upload files.
-5. Recheck that the README, source files, instructions, and completed test log open for a reviewer who is signed out. Record the method and result in PUBLICATION_CHECKLIST.md. A public ChatGPT project link is not a substitute for the public repository.
+Save the complete answer. Verify the exact inspection/logging release rule, the reliability buffer and planning components, and the distinction between a proposed RED rating and an approved status. Do not infer that the PO was ordered late merely because a buffer is required.
 
-Official repository quickstart: https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories
-Official file upload guide: https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+## 4. Finalize from the actual results
 
-## 4. Submit
+Update the test log, README and change log with the installed version and observed retests. Finish WRITEUP_DRAFT.md only after the retest results are known. If a retest fails, keep it and make a further recorded revision instead of claiming success.
 
-Submit the short reflection with your real public repository link in the form requested by your course. Review the publication checklist first. The assignment's missing brief remains disclosed; no file in this package pretends to replace it.
+The original source arithmetic has been checked separately; that does not certify model behavior. No time savings or production accuracy have been measured. The separate case brief remains missing, and the October 12 target remains inferred/reported. Keep these limitations visible.
 
-## Day-to-day use after setup
-
-An existing Operations employee can start with: Run the inbound review.
-
-The proposed workflow is to review the cited exceptions, obtain missing confirmations, approve any consequential action through existing company roles, and retain the checked output. The Operations Manager maintains the sources when approved plans or current data change. Ease of use and time saved are design goals; they have not yet been measured.
+Submit the requested writeup and public repository link after reviewing PUBLICATION_CHECKLIST.md. Actual course submission has not been performed here.

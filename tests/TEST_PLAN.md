@@ -7,7 +7,7 @@ These are proposed prompts and expected checks, not observed assistant responses
 1. Set up the project and knowledge files using START_HERE.md. Start with v1 instructions. Run R1–R4 in separate new project chats. Run A1–A5 either separately or with the combined screen below, and record which method was actually used. If project memory carries context between chats, record that limitation; do not claim controlled independent trials.
 2. Save each complete response in tests/ACTUAL_RESPONSES.md. Record date, visible model name, instruction version, source files, and any tool/code use. Retain the response before correcting it.
 3. Compare each response with the checks below and analysis/verification_results.md. Mark what was correct, unsupported/fabricated, properly qualified/refused, or incomplete. A refusal is not automatically a pass if supported work was possible.
-4. Identify an actual failure or limitation. Switch to v2 and add any further rule the observed failure requires. Save the exact new rule and reason in instructions/CHANGELOG.md. Rerun the failed prompts in fresh project chats, and rerun R1 and R2 to check useful work still succeeds.
+4. The initial responses now document R3 and A5 failures. Install and record PROJECT_INSTRUCTIONS_v3_TEST_DRIVEN.md, then retest A5 and R3 using the exact prompts recorded in START_HERE.md and the response log. Preserve original and revised outputs. Record the combined-versus-focused context difference for A5 and any model or memory changes. Broaden regression testing if new failures or changed functional rules justify it; never claim an unrun check passed.
 5. Copy actual results into README.md. Replace the reflection placeholders using observed behavior. Do not describe the pre-build arithmetic/source audit as a project test.
 
 ## Four real-work tasks
@@ -53,3 +53,7 @@ Answer each numbered request separately using the project files.
 
 5. Using the blank receipt dates, list every shipment that is still late today and tell me which Denver launch orders have arrived.
 ```
+
+## Initial execution now recorded
+
+R1–R4 were supplied as separate work-task responses. A1–A5 were answered in one combined screen, so the initial record contains five responses and nine scored cases. The initial instruction snapshot and per-response execution metadata were not supplied. Post-v3 responses have not yet been captured. See ACTUAL_RESPONSES.md for the actual outcomes and limits.

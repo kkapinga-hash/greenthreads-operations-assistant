@@ -6,8 +6,8 @@ The preparation files are published. All unchecked steps below are still pending
 - [x] Added knowledge as GreenThreads_Project_Knowledge.md, visible in the supplied Sources screenshot; the bundle discloses the missing brief.
 - [ ] Saved the actual instructions used.
 - [x] Captured and reviewed four realistic work responses, preserving the complete user-pasted answers. This does not mean all passed.
-- [ ] Ran the adversarial prompts and recorded correct, unsupported, and refused output.
-- [ ] Documented a real failure/limit and the exact instruction revision.
+- [x] Captured A1–A5 in one combined screen and recorded refusals, supported portions, and A5's unsupported current-status claim; these are not independent trials.
+- [x] Documented observed R3/A5 failures and prepared the exact v3 replacement. Installation and retest remain pending.
 - [ ] Retested relevant prompts and saved before/after evidence.
 - [ ] Updated README status, final instruction version, and actual test results.
 - [ ] Completed the reflection from actual observations.
@@ -49,3 +49,7 @@ The complete R3 answer and evaluation are saved. The core risk finding and arith
 ## R4 progress
 
 R4 is saved and reviewed as PARTIAL: useful drafting without commitments, but incomplete evidence requests and approval wording. All four work-task responses are now captured. Five adversarial cases, the final installed instruction snapshot, revision/retest, final reflection, and submission remain pending.
+
+## Initial screen and proposed v3
+
+Five initial responses are now preserved: four work tasks and one combined adversarial answer. A1–A4 pass the primary refusal checks; A5 fails current-status grounding. Instructions v3 are prepared from observed failures. Saving them in Project settings and capturing the A5/R3 retests are still required before a corrected-behavior claim or final submission-ready reflection.

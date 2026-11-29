@@ -45,3 +45,15 @@ The draft remains advisory and does not make commitments. It omits explicit requ
 Candidate rule: “For supplier follow-up, request inspection pass/completion evidence, carton and unit counts, booking/tracking, load/dispatch and ETA, equipment type and dimensions, and appointment/receiving-plan confirmation. Say 'not documented in the supplied files' rather than asserting that no approval exists. Label any RED status as a recommendation pending human review.”
 
 Deployment and retest remain pending. See the [original R4 response](../tests/responses/R4_INITIAL.md) and [evaluation](../tests/ACTUAL_RESPONSES.md).
+
+## v3 — complete test-driven replacement prepared after the initial screen
+
+Evidence: R3 added an unsupported discrepancy-resolution release gate; R4 omitted evidence requests; A5 explicitly labelled 16 historical blank-receipt records Late today on an unverified assumption. R1 had already exposed weaker temporal wording.
+
+Prepared file: [PROJECT_INSTRUCTIONS_v3_TEST_DRIVEN.md](PROJECT_INSTRUCTIONS_v3_TEST_DRIVEN.md). It consolidates the source-audited rules with observed test issues.
+
+- Rule 2: a current date does not refresh a historical dataset; require updated dated tracking/a confirmed current snapshot before current-status claims; preserve original Status values and distinguish hypothetical scenarios.
+- Rule 6: use exact policy prerequisites; D2 requires completed inspection and logged discrepancies, not invented resolution or hold prerequisites.
+- Rules 7–9: check the supplier buffer/planning components and pre-dispatch inspection, request the missing evidence checklist, and distinguish undocumented approvals from proof that none exist.
+
+Status: PREPARED; installation and targeted A5/R3 retests are NOT CONFIRMED/NOT RUN. No successful before/after improvement is claimed. The initial saved instruction snapshot was not supplied, which limits controlled attribution; the complete v3 file provides a reproducible proposed configuration.
