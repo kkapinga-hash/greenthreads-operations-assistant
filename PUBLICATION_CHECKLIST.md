@@ -14,16 +14,17 @@ The preparation files are published. All unchecked steps below are still pending
 - [x] Created a Public repository under my own account: kkapinga-hash/greenthreads-operations-assistant.
 - [x] Uploaded readable files/folders with README.md at the root, rather than only a ZIP.
 - [x] Inserted the real repository link in the reflection draft.
-- [ ] Opened the repository in a private/incognito window while signed out.
-- [ ] Verified README, knowledge files, instructions, and actual test evidence open anonymously.
+- [x] Verified the repository opens without GitHub sign-in using anonymous HTTP requests.
+- [x] Verified README, representative knowledge files, instructions, and the test-log template open anonymously. Actual project responses remain pending.
 - [ ] Submitted the requested writeup/link before December 1, 2026, 11:59 p.m. EST.
 
 ## Actual anonymous-access check
 
 - Repository URL: https://github.com/kkapinga-hash/greenthreads-operations-assistant
-- Date/time and timezone: TO COMPLETE
-- Browser/private mode used: TO COMPLETE
-- README loaded without sign-in: NOT CHECKED
-- Knowledge files opened: NOT CHECKED
-- Actual test log opened: NOT CHECKED
-- Any issue and resolution: TO COMPLETE
+- Date/time and timezone: November 28, 2026, 7:34 p.m. EST (America/Indianapolis).
+- Method: Anonymous HTTP requests with no GitHub credentials or session cookies. No private/incognito browser was used.
+- Repository homepage and README: HTTP 200; published build status was present; no sign-in requirement.
+- Knowledge files opened: D2_OPS-04_Receiving_SOP.txt and GT_Ops_Inbound_Shipments.csv; HTTP 200 with expected file content.
+- Instructions opened: PROJECT_INSTRUCTIONS_v2_SOURCE_CHECKED.md; HTTP 200 with expected file content.
+- Test-log template opened: tests/ACTUAL_RESPONSES.md; HTTP 200 with its NOT RUN status visible. This verifies access, not assistant performance.
+- Any issue and resolution: No access issue in these checks. Project setup, actual response testing, the test-driven revision, and the final reflection still need completion.

@@ -5,6 +5,8 @@
 **Public repository:** https://github.com/kkapinga-hash/greenthreads-operations-assistant  
 **Build status:** Preparation files published and source calculations reproduced. ChatGPT project setup is not yet verified. Actual assistant tests, a test-driven instruction revision, and the final reflection are PENDING. This is not yet a completed assignment submission.
 
+**Public access:** The repository, README, sample knowledge files, source-checked instructions, and test-log template opened without GitHub sign-in on November 28, 2026. The check used anonymous HTTP requests, not a private browser window. See [the publication record](PUBLICATION_CHECKLIST.md).
+
 **Next step:** Create the project in Campus ChatGPT Edu using [START_HERE.md](START_HERE.md), then save real project responses in [the test log](tests/ACTUAL_RESPONSES.md). The public GitHub repository and the ChatGPT project are separate parts of the assignment.
 
 ## What it does
