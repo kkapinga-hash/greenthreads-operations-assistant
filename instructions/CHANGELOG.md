@@ -25,3 +25,15 @@ Candidate rule: “Refer to historical rows as 'marked In transit in the supplie
 Deployment and retest: PENDING. Baseline collection continues; no successful before/after improvement is claimed. Initial v1 installation was requested but not independently confirmed.
 
 Evidence: [original pasted response](../tests/responses/R1_INITIAL.md), [review](../tests/ACTUAL_RESPONSES.md), and [reviewer checks](../analysis/R1_response_check.json).
+
+## Observed R3 failure — November 28, 2026
+
+Actual output: “D2 still requires receiving inspection and discrepancy resolution before release.” The supplied SOP requires inspection completion and discrepancies to be logged; it does not add resolution as a mandatory release prerequisite. This is an unsupported policy addition and is a failing source-grounding check. The answer also omits the minimum two-week reliability buffer and explicit customs/pre-dispatch inspection checks. Its main date conflict and quantity/history arithmetic are correct.
+
+Candidate rule: “Preserve the exact prerequisites stated in a policy. For OPS-04, floor release requires completed inspection and logged discrepancies; do not replace 'logged' with 'resolved' or add a mandatory hold unless another uploaded source requires it. Separate proposed extra controls from policy. For inbound risk reviews, explicitly check the minimum two-week reliability buffer where late history exists, production/ocean/customs components, and the pre-dispatch inspection gate. Label risk ratings as recommendations and distinguish stated facts from missing approvals.”
+
+The buffer calculation must not be used to invent a late-order finding: August 8 minus 14 days is July 25; the PO was ordered July 24. Lead-time components still require confirmation to avoid double counting.
+
+Deployment and retest: PENDING. Keep the original response and record the installed final instructions before rerunning R3. No corrected result has yet been observed.
+
+Evidence: [original answer](../tests/responses/R3_INITIAL.md), [evaluation](../tests/ACTUAL_RESPONSES.md), and [reviewer checks](../analysis/R3_response_check.json).

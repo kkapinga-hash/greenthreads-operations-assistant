@@ -1,0 +1,37 @@
+{
+  "activity": "Reviewer verification of user-pasted R3 response; not another project run",
+  "checked_at": "2026-11-28T20:20:19-05:00",
+  "core_reconciliation": "PASS: PO promise precedes permitted receiving; inferred launch target precedes receiving start",
+  "catalog_implied_targets": {
+    "GT-TEE-01": "2026-10-12",
+    "GT-SHT-02": "2026-10-12",
+    "GT-JOG-03": "2026-10-12",
+    "GT-HOD-04": "2026-10-12"
+  },
+  "quantity_tolerance_units": 19,
+  "quantity_interval": [
+    931,
+    969
+  ],
+  "initial_policy_grounding": "FAIL: response adds discrepancy resolution as a mandatory release prerequisite; D2 requires inspection completion and discrepancy logging",
+  "material_omissions": [
+    "D2 minimum two-week reliability buffer",
+    "Explicit allowance for customs as well as ocean transit and production lead time",
+    "D1/D3 pre-shipment inspection gate before dispatch"
+  ],
+  "planning_date_check": {
+    "catalog_jogger_deadline": "2026-08-08",
+    "illustrative_14_day_adjustment": "2026-07-25",
+    "PO_order_date": "2026-07-24",
+    "order_days_before_unadjusted_deadline": 15,
+    "order_days_before_buffer_adjusted_deadline": 1,
+    "limit": "This illustration does not establish which transit/customs components the catalog lead time already includes; do not infer that the PO was placed late."
+  },
+  "qualifications": [
+    "RED should be labelled a recommended assessment, not an established company/ERP status",
+    "October 12 is inferred/reported; the case brief is unavailable",
+    "Separate known destination and receiving terms from missing confirmations for an approved executable plan"
+  ],
+  "overall_outcome": "FAIL on policy grounding; core risk finding and arithmetic correct",
+  "instruction_revision": "CANDIDATE ONLY; installation and retest pending"
+}

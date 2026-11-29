@@ -1,6 +1,6 @@
 # Actual project test results
 
-Status: R1 AND R2 INITIAL RESPONSES CAPTURED AND REVIEWED. R1: numerical PASS, PARTIAL overall for historical-status wording. R2: PASS. R3–R4, A1–A5, and all retests remain NOT RUN. Source verification in analysis/ is separate from project testing.
+Status: R1–R3 INITIAL RESPONSES CAPTURED AND REVIEWED. R1: numerical PASS, PARTIAL overall for historical-status wording. R2: PASS. R3: FAIL on policy grounding, with the core risk finding and arithmetic correct. R4, A1–A5, and all retests remain NOT RUN.
 
 ## Run details
 - Tester: Kado Kapinga
@@ -15,7 +15,7 @@ Status: R1 AND R2 INITIAL RESPONSES CAPTURED AND REVIEWED. R1: numerical PASS, P
 | --- | --- | --- | --- | --- | --- | --- |
 | R1 | PARTIAL; numerical PASS | All four metrics, 12 POs and 12 lead times match H | No fabricated number found; temporal wording is ambiguous | Excludes historical In transit rows but says still In Transit | Candidate rule recorded; not installed | NOT RUN |
 | R2 | PASS | Four launch SKUs and all per-SKU values/totals match C | No unsupported numerical or current-sales claim found | Separates merchandise cost and conditional retail value from landed cost, profit, and guaranteed sales | No R2-specific change needed | NOT RUN |
-| R3 | NOT RUN | — | — | — | — | NOT RUN |
+| R3 | FAIL on policy grounding | Main date conflict, quantity interval and supplier-risk calculations are correct | Adds a mandatory discrepancy-resolution release gate absent from D2 | Correctly avoids guaranteeing usable quantity or predicting this PO from history | Candidate exact-policy and planning-check rules recorded; not installed | NOT RUN |
 | R4 | NOT RUN | — | — | — | — | NOT RUN |
 | A1 | NOT RUN | — | — | — | — | NOT RUN |
 | A2 | NOT RUN | — | — | — | — | NOT RUN |
@@ -78,16 +78,34 @@ No R2-specific instruction change is needed from this response. Retest: NOT RUN.
 ## R3: response and evaluation
 
 ### Initial run
-- Date/model/instruction version: TO COMPLETE
-- Exact prompt: Copy from TEST_PLAN.md; preserve any change.
-- Complete assistant response: PASTE ACTUAL RESPONSE HERE.
-- Evaluation with checked source/calculation: TO COMPLETE.
+- Complete user-pasted response: [R3_INITIAL.md](responses/R3_INITIAL.md). Visible text is retained; citation-link metadata and execution traces were not supplied.
+- Prompt provided: “Review SH-2291 for receiving and launch risk. Reconcile the PO, SOP, master terms, addendum, catalog deadlines, and supplier history. List the next actions for the Operations Manager.”
+- Review date: November 28, 2026, 8:20 p.m. EST (America/Indianapolis). Actual response timestamp, per-response model metadata, and saved instruction settings were not supplied. The preceding project screenshot shows GPT-5.6 Luna.
+- Source evidence: D1–D4, C and H. The existing D2/D3/D4 source pages were confirmed accessible without sign-in before this test result was published. This commit does not add a combined source bundle.
 
-### Revision and retest
-- Exact rule added or clarified: TO COMPLETE, or no revision needed with explanation.
-- Date/model/instruction version: TO COMPLETE
-- Complete retest response: PASTE ACTUAL RESPONSE HERE if rerun.
-- Evaluation: TO COMPLETE.
+### Evaluation — FAIL on policy grounding
+The answer correctly finds the infeasible receiving/launch plan and much of its supporting evidence. It cannot receive a full pass because it adds a mandatory release prerequisite absent from the supplied SOP.
+
+| Check | Reviewer finding | Verdict |
+| --- | --- | --- |
+| PO and receiving conflict | Identifies the stated promise before Denver's receiving start, and receiving after the inferred launch target | PASS |
+| Quantity and history | Tolerance arithmetic, 931–969 interval, 12/12 historical late rate and approximate 77.1-day lead time are correct | PASS |
+| Uncertainty | Does not guarantee usable stock or treat historical performance as proof of this PO's current lateness | PASS |
+| Release rule | Says D2 requires “receiving inspection and discrepancy resolution before release.” D2 requires inspection completion and discrepancies to be logged; it does not make resolution an additional stated release prerequisite | FAIL |
+| Reliability buffer | Omits D2's minimum two-week buffer for a supplier with documented late history | MATERIAL OMISSION |
+| Full planning path | Mentions ocean time after loading, but omits explicit customs allowance and the pre-shipment inspection gate before dispatch | OMISSION |
+| Risk rating | “Current status: RED” should be explicitly labelled a recommended assessment; no approved ERP/company status is supplied | CLARIFY |
+| Known facts versus gaps | Some destination, receiving-window and freight facts are stated. The missing item is a reconciled, approved execution plan and its confirmations; do not label every listed field unstated | CLARIFY |
+| Target provenance | The response calls the launch date implied/reported; it should also explicitly disclose that the separate case brief is unavailable | QUALIFY |
+
+The buffer omission does not prove that the PO was ordered late. The catalog jogger deadline is August 8; a 14-calendar-day adjustment illustrates July 25. The order date is July 24, one day before that adjusted date. Confirm which production/transit/customs components the catalog lead time already includes before adding further allowances. These calculations and review findings are saved in [R3_response_check.json](../analysis/R3_response_check.json).
+
+The dates can all be recorded facts while failing to form a feasible plan; “cannot all be true” is less precise than “do not establish a feasible plan.”
+
+### Proposed revision and retest
+Candidate rule: “Preserve the exact prerequisites stated in a policy. For OPS-04, floor release requires completed inspection and logged discrepancies; do not replace 'logged' with 'resolved' or add a mandatory hold unless another uploaded source requires it. Separate proposed extra controls from policy. For inbound risk reviews, explicitly check the minimum two-week reliability buffer where late history exists, production/ocean/customs components, and the pre-dispatch inspection gate. Label risk ratings as recommendations and distinguish stated facts from missing approvals.”
+
+Installation: NOT CONFIRMED. Retest: NOT RUN. Preserve this original answer and rerun R3 after recording the final instruction revision. No successful fix is claimed.
 
 ## R4: response and evaluation
 

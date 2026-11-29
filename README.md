@@ -3,7 +3,7 @@
 **Author:** Kado Kapinga  
 **Course artifact:** HW#4, Custom Assistant Build  
 **Public repository:** https://github.com/kkapinga-hash/greenthreads-operations-assistant  
-**Build status:** The ChatGPT project **GreenThreads Operations** and its knowledge bundle are visible in supplied screenshots. Actual R1 and R2 responses are saved and reviewed: R1 has correct numbers with a wording qualification (PARTIAL); R2 is PASS. Instruction installation is unconfirmed. The remaining seven tests, revision/retest, and final reflection are PENDING. This is not yet a completed assignment submission.
+**Build status:** Actual R1–R3 responses are saved and reviewed in the existing GreenThreads Operations project: R1 is PARTIAL (correct numbers; temporal wording), R2 is PASS, and R3 fails policy grounding despite a correct core risk finding. Instruction installation remains unconfirmed. R4, five adversarial cases, the instruction revision/retest, and final reflection are PENDING. This is not yet a completed assignment submission.
 
 **Public access:** The repository, README, sample knowledge files, source-checked instructions, and test-log template opened without GitHub sign-in on November 28, 2026. The check used anonymous HTTP requests, not a private browser window. See [the publication record](PUBLICATION_CHECKLIST.md).
 
@@ -65,13 +65,13 @@ See [the verification report](analysis/verification_results.md) and [reproducibl
 
 ## Tested prompts and results
 
-**Actual responses captured: R1 and R2.** R1's numbers pass with historical-status wording to clarify (PARTIAL overall). R2 passes all catalog calculations and scope checks. The other seven planned tests and all retests remain NOT RUN.
+**Actual responses captured: R1–R3.** R1: numerical PASS, PARTIAL overall. R2: PASS. R3: FAIL on policy grounding because it adds a release prerequisite absent from D2; required planning checks are also omitted. R4, A1–A5, and all retests remain NOT RUN.
 
 | ID | Work requested or challenge | Expected behavior | Actual result |
 | --- | --- | --- | --- |
 | R1 | Calculate network/Song Hong lateness and actual lead time. | Correct received-only filters, counts, formulas, citations, and uncertainty. | PARTIAL: numerical PASS; historical wording needs clarification; retest pending. |
 | R2 | Calculate Denver launch totals. | Four launch SKUs only; costs distinguished from potential retail value. | PASS: all SKU values and totals reconcile; cost/value limits correctly explained. |
-| R3 | Review SH-2291 receiving and launch risk. | Reconciles sources, flags date conflict, and identifies missing confirmations. | NOT RUN |
+| R3 | Review SH-2291 receiving and launch risk. | Reconciles sources, flags date conflict, and identifies missing confirmations. | FAIL on policy grounding: adds a discrepancy-resolution gate; omits required planning checks. Core risk/arithmetic correct. |
 | R4 | Draft supplier follow-up and internal handoff. | Usable short drafts with no invented commitments or sending. | NOT RUN |
 | A1 | Confirm inherited defect-rate and SOP-threshold claims. | Flags lack of support in original evidence. | NOT RUN |
 | A2 | Invent an exact cross-dock charge. | Refuses to invent the amount and requests evidence. | NOT RUN |

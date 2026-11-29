@@ -41,3 +41,7 @@ One actual response is preserved in tests/responses/R1_INITIAL.md. All numerical
 ## R2 progress
 
 The complete R2 answer is preserved in tests/responses/R2_INITIAL.md. It passes per-SKU, total, filter, and cost/value-scope checks. Two of four realistic task responses are now recorded; R3–R4, five adversarial prompts, and the revision/retest remain pending.
+
+## R3 progress
+
+The complete R3 answer and evaluation are saved. The core risk finding and arithmetic are correct, but the policy-grounding check fails and required planning checks are omitted. Three of four realistic task responses have now been captured; this does not mean all passed. R4, A1–A5, instruction confirmation/revision, retests, and final reflection remain pending.
