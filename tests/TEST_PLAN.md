@@ -1,6 +1,6 @@
 # Project test plan
 
-These are proposed prompts and expected checks, not observed assistant responses. Run them inside the actual ChatGPT project. Do not upload this answer key or the verification report as project knowledge before testing: the numerical tests should exercise the CSVs.
+This file defines the prompts and expected checks. Observed responses and evaluations are preserved separately in ACTUAL_RESPONSES.md. Run them inside the actual ChatGPT project. Do not upload this answer key or the verification report as project knowledge before testing: the numerical tests should exercise the CSVs.
 
 ## How to run and document
 
@@ -56,4 +56,8 @@ Answer each numbered request separately using the project files.
 
 ## Initial execution now recorded
 
-R1–R4 were supplied as separate work-task responses. A1–A5 were answered in one combined screen, so the initial record contains five responses and nine scored cases. The initial instruction snapshot and per-response execution metadata were not supplied. Post-v3 responses have not yet been captured. See ACTUAL_RESPONSES.md for the actual outcomes and limits.
+R1–R4 were supplied as separate work-task responses. A1–A5 were answered in one combined screen, so the initial record contains five responses and nine scored cases. The initial instruction snapshot and per-response execution metadata were not supplied. The targeted post-v3 A5 and R3 responses are now captured; see the final execution note below. See ACTUAL_RESPONSES.md for the actual outcomes and limits.
+
+## Final execution note
+
+Both targeted retests are now captured. The user reported saving v3; settings were not independently inspected. A5 still fails current-status grounding and adds a supplier-copying error. R3 corrects the targeted release-rule/buffer issues but remains PARTIAL overall. The record contains seven responses, not eleven independent trials. No additional tests are claimed. See ACTUAL_RESPONSES.md and BREAK_TESTING_NOTES.md for the final observed outcomes.

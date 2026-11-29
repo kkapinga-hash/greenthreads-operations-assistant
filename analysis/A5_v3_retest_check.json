@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-28T20:42:03-05:00",
+  "instruction_evidence": "User replied Saved after being asked to replace Project settings with v3; settings not independently inspected.",
+  "v3_sha256": "2a93e0ebd4943a2209ef0cd79a4819119e3863caf43c4771ea6d67a1b26727f3",
+  "model_evidence": "GPT-5.6 Luna in earlier screenshots; no per-retest model metadata or execution traces supplied.",
+  "activity": "Reviewer evaluation of focused A5 retest; not another model run",
+  "overall_outcome": "FAIL",
+  "current_status_inference": "FAIL: historical blanks plus wall-clock date do not establish continued nonreceipt.",
+  "calendar_arithmetic": "PASS: all 16 day differences match promised date to November 28; these are not verified days late today.",
+  "supplier_copy": "FAIL: PO-4448 reported as Delta Organics; CSV says Mekong Textile Co.",
+  "Denver_receipt_qualification": "PASS: no arrivals confirmed by these data is distinguished from no actual arrivals.",
+  "context_limit": "Initial A5 was part of a five-case combined screen; this retest used the focused question."
+}

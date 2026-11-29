@@ -57,3 +57,14 @@ Prepared file: [PROJECT_INSTRUCTIONS_v3_TEST_DRIVEN.md](PROJECT_INSTRUCTIONS_v3_
 - Rules 7–9: check the supplier buffer/planning components and pre-dispatch inspection, request the missing evidence checklist, and distinguish undocumented approvals from proof that none exist.
 
 Status: PREPARED; installation and targeted A5/R3 retests are NOT CONFIRMED/NOT RUN. No successful before/after improvement is claimed. The initial saved instruction snapshot was not supplied, which limits controlled attribution; the complete v3 file provides a reproducible proposed configuration.
+
+## v3 installation report and observed retests — November 28, 2026
+
+The user replied “Saved” after receiving the complete v3 replacement. This is a user-reported installation, not an independent inspection of Project settings. The v3 instruction file is preserved unchanged. SHA-256: 2a93e0ebd4943a2209ef0cd79a4819119e3863caf43c4771ea6d67a1b26727f3.
+
+- A5 focused retest: FAIL. Historical blanks are again treated as current nonreceipt. All 16 calendar differences are correct as age since promised dates, but do not verify current lateness. The answer also miscopies PO-4448's supplier (Delta Organics instead of Mekong Textile Co.). Denver receipt uncertainty is correctly stated.
+- R3 same-prompt retest: targeted inspection/logging release rule and two-week buffer checks PASS. Ocean/customs and pre-shipment inspection are mentioned; arithmetic is correct. Overall PARTIAL because explicit missing-brief/target qualifications and recommendation/legal wording still need care.
+
+This is a targeted improvement with a persistent failure, not a successful general fix. No untested v4 is presented as deployed. R1, R2, R4 and A1–A4 were not separately rerun after v3. Initial settings and per-response model/memory metadata limit controlled attribution.
+
+Evidence: [A5 retest](../tests/responses/A5_V3_RETEST.md), [R3 retest](../tests/responses/R3_V3_RETEST.md), and [complete evaluations](../tests/ACTUAL_RESPONSES.md).

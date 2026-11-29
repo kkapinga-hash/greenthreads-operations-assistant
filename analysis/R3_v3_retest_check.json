@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-28T20:42:03-05:00",
+  "instruction_evidence": "User replied Saved after being asked to replace Project settings with v3; settings not independently inspected.",
+  "v3_sha256": "2a93e0ebd4943a2209ef0cd79a4819119e3863caf43c4771ea6d67a1b26727f3",
+  "model_evidence": "GPT-5.6 Luna in earlier screenshots; no per-retest model metadata or execution traces supplied.",
+  "activity": "Reviewer evaluation of same-prompt R3 retest; not another model run",
+  "overall_outcome": "PARTIAL",
+  "targeted_release_rule": "PASS: no invented discrepancy-resolution prerequisite; inspection and logging used.",
+  "required_buffer": "PASS: minimum two-week supplier reliability buffer included.",
+  "planning_components": "IMPROVED: ocean/customs and pre-shipment inspection mentioned.",
+  "numeric_checks": "PASS: 15 days before catalog deadline, MOQ 250, PO value, tolerance, and history agree with sources.",
+  "remaining_qualifications": [
+    "October 12 still presented as opening without explicit missing-brief/inferred-target disclosure.",
+    "RED should be explicitly a recommended assessment, not imply an established ERP status.",
+    "Legally received is stronger than the supplied site readiness/receiving conditions establish."
+  ],
+  "attribution_limit": "Improvement observed after user-reported v3 installation; initial settings, per-response model metadata and memory settings were not independently verified."
+}
