@@ -15,3 +15,13 @@ Reason: comparison of prior HW#3 text with D2 and H found that a prior claim can
 - Retest result and saved response: TO COMPLETE.
 
 Do not label a test as failed or fixed unless an actual project response demonstrates it. If all planned tests pass, try additional difficult prompts and record the observed outcomes honestly; ask the instructor how to document a no-failure result if necessary. Preserve v1 and v2 and save any additional tested revision under a new version filename.
+
+## Observed R1 limitation — November 28, 2026
+
+R1's four numerical results, 12 PO references, and 12 individual lead times match H. Numerical review: PASS. Overall: PARTIAL because “16 are still In Transit” could imply current tracking status. This is ambiguity to clarify, not proof that a specific shipment event is false.
+
+Candidate rule: “Refer to historical rows as 'marked In transit in the supplied CSV.' Do not call them 'still in transit' or assert a current delivery status without updated tracking and an explicit as-of date. Describe earlier homework ledgers as secondary analysis; do not claim independent execution unless a saved tool run or workbook is available.”
+
+Deployment and retest: PENDING. Baseline collection continues; no successful before/after improvement is claimed. Initial v1 installation was requested but not independently confirmed.
+
+Evidence: [original pasted response](../tests/responses/R1_INITIAL.md), [review](../tests/ACTUAL_RESPONSES.md), and [reviewer checks](../analysis/R1_response_check.json).

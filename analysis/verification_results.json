@@ -1,5 +1,5 @@
 {
-  "activity": "Source data verification; actual project assistant tests remain NOT RUN",
+  "activity": "Source data verification; project response tests are tracked separately in tests/ACTUAL_RESPONSES.md",
   "shipment_rows": 96,
   "unique_POs": 96,
   "received": 80,

@@ -61,7 +61,7 @@ for supplier in sorted(set(r['Supplier'] for r in shipments)):
 
 targets = {r['SKU']: (date.fromisoformat(r['Order_By_Date']) + timedelta(days=int(r['Lead_Time_Days']))).isoformat() for r in launch}
 results = {
-    'activity': 'Source data verification; actual project assistant tests remain NOT RUN',
+    'activity': 'Source data verification; project response tests are tracked separately in tests/ACTUAL_RESPONSES.md',
     'shipment_rows': len(shipments),
     'unique_POs': len(set(r['PO_Number'] for r in shipments)),
     'received': len(received), 'in_transit': len(transit),

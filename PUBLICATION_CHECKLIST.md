@@ -3,7 +3,7 @@
 The preparation files are published. All unchecked steps below are still pending; publication does not establish that the assistant has been built or tested.
 
 - [x] Created the GreenThreads Operations project; its existence is confirmed in the supplied screenshot.
-- [ ] Uploaded available knowledge files and disclosed the unavailable case brief.
+- [x] Added knowledge as GreenThreads_Project_Knowledge.md, visible in the supplied Sources screenshot; the bundle discloses the missing brief.
 - [ ] Saved the actual instructions used.
 - [ ] Ran four realistic work prompts and saved complete responses.
 - [ ] Ran the adversarial prompts and recorded correct, unsupported, and refused output.
@@ -33,3 +33,7 @@ The preparation files are published. All unchecked steps below are still pending
 
 - The supplied screenshot shows an existing project named GreenThreads Operations and no chats yet.
 - Instructions, source uploads, model settings, and actual project responses have not yet been confirmed. The screenshot does not establish those steps.
+
+## R1 progress
+
+One actual response is preserved in tests/responses/R1_INITIAL.md. All numerical checks pass. Historical-status wording needs clarification (PARTIAL overall). The remaining baseline tests, instruction-installation confirmation, revision/retest, and final reflection remain pending.

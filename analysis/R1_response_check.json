@@ -1,0 +1,19 @@
+{
+  "activity": "Reviewer verification of user-pasted R1 response; not a new project run",
+  "checked_at": "2026-11-28T20:07:20-05:00",
+  "checks": {
+    "network_received": true,
+    "network_late": true,
+    "historical_in_transit": true,
+    "song_received": true,
+    "song_late": true,
+    "song_delay_sum": true,
+    "song_lead_sum": true,
+    "song_lead_list": true
+  },
+  "numeric_outcome": "PASS",
+  "overall_outcome": "PARTIAL: ambiguous temporal wording",
+  "wording_observed": "16 are still In Transit",
+  "qualification": "The dataset is historical and has no explicit snapshot date; present shipment status is not established.",
+  "project_retest": "NOT RUN"
+}

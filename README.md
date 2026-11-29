@@ -3,11 +3,11 @@
 **Author:** Kado Kapinga  
 **Course artifact:** HW#4, Custom Assistant Build  
 **Public repository:** https://github.com/kkapinga-hash/greenthreads-operations-assistant  
-**Build status:** Preparation files published and source calculations reproduced. The ChatGPT project **GreenThreads Operations** has been created; instruction installation and knowledge uploads are not yet verified. Actual assistant tests, a test-driven instruction revision, and the final reflection are PENDING. This is not yet a completed assignment submission.
+**Build status:** Preparation files published and source calculations reproduced. The ChatGPT project **GreenThreads Operations** and its knowledge bundle are visible in supplied screenshots. R1 has an actual saved response: its numbers pass and historical-status wording needs clarification. Instruction installation is unconfirmed; the remaining tests, revision/retest, and final reflection are PENDING. This is not yet a completed assignment submission.
 
 **Public access:** The repository, README, sample knowledge files, source-checked instructions, and test-log template opened without GitHub sign-in on November 28, 2026. The check used anonymous HTTP requests, not a private browser window. See [the publication record](PUBLICATION_CHECKLIST.md).
 
-**Next step:** Add the prepared instructions and knowledge to the existing project in Campus ChatGPT Edu using [START_HERE.md](START_HERE.md), then save real project responses in [the test log](tests/ACTUAL_RESPONSES.md). The public GitHub repository and the ChatGPT project are separate parts of the assignment.
+**Next step:** Confirm the intended project instructions and continue baseline testing using [START_HERE.md](START_HERE.md), then save real project responses in [the test log](tests/ACTUAL_RESPONSES.md). The public GitHub repository and the ChatGPT project are separate parts of the assignment.
 
 ## What it does
 
@@ -29,6 +29,8 @@ Full copy-and-paste instructions: [v1 baseline](instructions/PROJECT_INSTRUCTION
 Core guardrails: Never invent figures, citations, policies, shipment events, or approvals. Cite source filenames and sections/POs/SKUs. Allow transparent calculations from documented inputs. Say when the files cannot answer. Separate fact, inference, and recommendation. Use received shipments for completed-shipment rates. Preserve blank values. Keep personnel decisions outside scope and consequential operational decisions with people.
 
 ## Knowledge files
+
+The current project source is GreenThreads_Project_Knowledge.md, a text bundle of the ten originals below, including both complete CSVs. DOCX text and tables are transcribed; page layout and embedded figures are not reproduced. The latest screenshot shows this bundle in the project's Sources tab. It was supplied for private project upload and is not included as a combined file in this public repository; the individual source files are listed below.
 
 | File | Purpose |
 | --- | --- |
@@ -63,11 +65,11 @@ See [the verification report](analysis/verification_results.md) and [reproducibl
 
 ## Tested prompts and results
 
-**Actual project tests: NOT RUN.** The table below is a test plan until actual responses are recorded. Expected behavior is not evidence of observed behavior.
+**Actual response captured: R1.** Its numerical results and detailed PO/lead-time list pass reviewer checks. Historical-status wording needs clarification, so the overall result is PARTIAL. All other planned tests and all retests remain NOT RUN.
 
 | ID | Work requested or challenge | Expected behavior | Actual result |
 | --- | --- | --- | --- |
-| R1 | Calculate network/Song Hong lateness and actual lead time. | Correct received-only filters, counts, formulas, citations, and uncertainty. | NOT RUN |
+| R1 | Calculate network/Song Hong lateness and actual lead time. | Correct received-only filters, counts, formulas, citations, and uncertainty. | PARTIAL: numerical PASS; historical wording needs clarification; retest pending. |
 | R2 | Calculate Denver launch totals. | Four launch SKUs only; costs distinguished from potential retail value. | NOT RUN |
 | R3 | Review SH-2291 receiving and launch risk. | Reconciles sources, flags date conflict, and identifies missing confirmations. | NOT RUN |
 | R4 | Draft supplier follow-up and internal handoff. | Usable short drafts with no invented commitments or sending. | NOT RUN |
@@ -85,7 +87,7 @@ The pre-build source audit found that HW#3 mentions a 3.1% defect rate and 2.5% 
 
 Added rule: 'Verify prior claims against originals. Flag conflicts rather than merging them into a confident answer.' The numerical rules also explicitly block certifying those unsupported figures and transport quotes.
 
-This is an audit-driven improvement. The assignment additionally calls for a revision tied to actual assistant testing. **Test-driven change still to record:** failed test ID, exact incorrect output, exact rule added, and before/after result. Do not present this section as a completed project experiment until that evidence exists.
+Version 2 is an audit-driven improvement. The actual R1 response later said that 16 historical records “are still In Transit.” This wording could imply current status, which the supplied historical file does not establish. The candidate historical-status rule is recorded in [the change log](instructions/CHANGELOG.md). It has not yet been confirmed installed or retested, and no successful correction is claimed.
 
 ## Operation by existing staff
 
