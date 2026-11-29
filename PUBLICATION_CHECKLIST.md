@@ -37,3 +37,7 @@ The preparation files are published. All unchecked steps below are still pending
 ## R1 progress
 
 One actual response is preserved in tests/responses/R1_INITIAL.md. All numerical checks pass. Historical-status wording needs clarification (PARTIAL overall). The remaining baseline tests, instruction-installation confirmation, revision/retest, and final reflection remain pending.
+
+## R2 progress
+
+The complete R2 answer is preserved in tests/responses/R2_INITIAL.md. It passes per-SKU, total, filter, and cost/value-scope checks. Two of four realistic task responses are now recorded; R3–R4, five adversarial prompts, and the revision/retest remain pending.

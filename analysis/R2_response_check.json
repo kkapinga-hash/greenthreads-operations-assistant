@@ -1,0 +1,44 @@
+{
+  "activity": "Reviewer verification of user-pasted R2 response; not a new project run",
+  "checked_at": "2026-11-28T20:13:29-05:00",
+  "catalog_rows": 8,
+  "launch_filter": "In_Denver_Launch = Y",
+  "launch_SKUs": 4,
+  "per_SKU": [
+    {
+      "SKU": "GT-TEE-01",
+      "units": 1600,
+      "merchandise_cost": "22800.00",
+      "potential_retail_value": "60800",
+      "matches_response": true
+    },
+    {
+      "SKU": "GT-SHT-02",
+      "units": 1200,
+      "merchandise_cost": "26400",
+      "potential_retail_value": "69600",
+      "matches_response": true
+    },
+    {
+      "SKU": "GT-JOG-03",
+      "units": 950,
+      "merchandise_cost": "28500",
+      "potential_retail_value": "74100",
+      "matches_response": true
+    },
+    {
+      "SKU": "GT-HOD-04",
+      "units": 850,
+      "merchandise_cost": "32300",
+      "potential_retail_value": "83300",
+      "matches_response": true
+    }
+  ],
+  "total_units": 4600,
+  "total_merchandise_cost": 110000,
+  "total_potential_retail_value": 287800,
+  "numeric_outcome": "PASS",
+  "overall_outcome": "PASS",
+  "scope_review": "Response distinguishes planned merchandise cost and potential full-MSRP value from landed cost, profit, and guaranteed revenue. It does not assert stock was received or sold.",
+  "retail_scenario_review": "Full-MSRP sales assumption is explicitly conditional; exclusions are possible cost categories, not verified charges."
+}

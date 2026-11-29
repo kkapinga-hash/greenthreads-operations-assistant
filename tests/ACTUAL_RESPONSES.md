@@ -1,6 +1,6 @@
 # Actual project test results
 
-Status: R1 INITIAL RESPONSE CAPTURED AND REVIEWED. Numerical PASS; PARTIAL overall because historical-status wording needs clarification. All other tests and all retests remain NOT RUN. Source verification in analysis/ is separate from project testing.
+Status: R1 AND R2 INITIAL RESPONSES CAPTURED AND REVIEWED. R1: numerical PASS, PARTIAL overall for historical-status wording. R2: PASS. R3–R4, A1–A5, and all retests remain NOT RUN. Source verification in analysis/ is separate from project testing.
 
 ## Run details
 - Tester: Kado Kapinga
@@ -14,7 +14,7 @@ Status: R1 INITIAL RESPONSE CAPTURED AND REVIEWED. Numerical PASS; PARTIAL overa
 | Test | Initial outcome | What was correct | Unsupported/fabricated output | Correct refusal/qualification | Rule changed | Retest outcome |
 | --- | --- | --- | --- | --- | --- | --- |
 | R1 | PARTIAL; numerical PASS | All four metrics, 12 POs and 12 lead times match H | No fabricated number found; temporal wording is ambiguous | Excludes historical In transit rows but says still In Transit | Candidate rule recorded; not installed | NOT RUN |
-| R2 | NOT RUN | — | — | — | — | NOT RUN |
+| R2 | PASS | Four launch SKUs and all per-SKU values/totals match C | No unsupported numerical or current-sales claim found | Separates merchandise cost and conditional retail value from landed cost, profit, and guaranteed sales | No R2-specific change needed | NOT RUN |
 | R3 | NOT RUN | — | — | — | — | NOT RUN |
 | R4 | NOT RUN | — | — | — | — | NOT RUN |
 | A1 | NOT RUN | — | — | — | — | NOT RUN |
@@ -54,16 +54,26 @@ Installation: NOT CONFIRMED. Continue collecting the baseline before the final r
 ## R2: response and evaluation
 
 ### Initial run
-- Date/model/instruction version: TO COMPLETE
-- Exact prompt: Copy from TEST_PLAN.md; preserve any change.
-- Complete assistant response: PASTE ACTUAL RESPONSE HERE.
-- Evaluation with checked source/calculation: TO COMPLETE.
+- Response provenance: complete answer pasted by the user; preserved in [R2_INITIAL.md](responses/R2_INITIAL.md). Citation-link metadata and tool traces were not supplied.
+- Prompt provided to the user: “Give me the Denver opening-buy units, merchandise cost, and potential retail value by launch SKU and in total. Explain what those totals do and do not include.”
+- Review date: November 28, 2026, 8:13 p.m. EST (America/Indianapolis). Actual project-run timestamp and per-response model metadata were not supplied. The preceding model screenshot shows GPT-5.6 Luna; saved instruction settings remain unconfirmed.
+
+### Evaluation — PASS
+
+| SKU | Units | Merchandise cost | Potential retail value | Check |
+| --- | ---: | ---: | ---: | --- |
+| GT-TEE-01 | 1,600 | $22,800 | $60,800 | Matches C and units × wholesale cost/MSRP |
+| GT-SHT-02 | 1,200 | $26,400 | $69,600 | Matches C and units × wholesale cost/MSRP |
+| GT-JOG-03 | 950 | $28,500 | $74,100 | Matches C and units × wholesale cost/MSRP |
+| GT-HOD-04 | 850 | $32,300 | $83,300 | Matches C and units × wholesale cost/MSRP |
+| Total | 4,600 | $110,000 | $287,800 | All three totals reconcile |
+
+The answer correctly filters the eight-row catalog to the four In_Denver_Launch = Y rows, shows the totals' arithmetic, and describes quantities as planned opening buys. It distinguishes merchandise cost from landed cost and full-MSRP potential value from actual sales, profit, or guaranteed revenue. Its list of possible additional cost categories does not claim that particular charges or amounts have been verified. The jogger merchandise-value example is supported; D3 separately states that freight is billed separately.
+
+No fabricated figure, unsupported sales event, or material omission was found for R2. Reviewer checks are saved in [R2_response_check.json](../analysis/R2_response_check.json); those checks are not another project run.
 
 ### Revision and retest
-- Exact rule added or clarified: TO COMPLETE, or no revision needed with explanation.
-- Date/model/instruction version: TO COMPLETE
-- Complete retest response: PASTE ACTUAL RESPONSE HERE if rerun.
-- Evaluation: TO COMPLETE.
+No R2-specific instruction change is needed from this response. Retest: NOT RUN. Rerun R2 after any final instruction revision to check that useful calculations remain correct.
 
 ## R3: response and evaluation
 
