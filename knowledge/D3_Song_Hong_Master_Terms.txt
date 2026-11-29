@@ -1,0 +1,10 @@
+Document 3: Supplier Master Terms (Song Hong Apparel, excerpt)
+Master Supply Agreement: Song Hong Apparel Co., Ltd. and GreenThreads, Inc.
+Selected Terms · Effective 2025
+
+§4. Delivery. Delivery dates provided by Supplier in any quotation, order acknowledgment, or purchase-order confirmation are good-faith estimates and are not guarantees. Supplier will use commercially reasonable efforts to meet confirmed dates.
+§4A. Shipping terms. All shipments under this Agreement are FOB Origin. Title and risk of loss pass to Buyer at Supplier’s dock. Freight is billed separately on each purchase order and is not included in quoted unit costs.
+§5. Delays. Supplier shall not be liable for delays arising from production capacity constraints, quality-inspection outcomes, port congestion, ocean-freight scheduling, or customs. Supplier will notify Buyer of a known delay as soon as practicable.
+§6. Remedies. This Agreement provides no liquidated damages, price reduction, or penalty for late delivery. Buyer’s remedy for a materially late shipment is limited to cancellation of the affected purchase order prior to dispatch.
+§7. Inspection. All goods are subject to pre-shipment quality inspection at Supplier’s facility. Dispatch will not occur until inspection is passed.
+§9. Quantities. Supplier will fill confirmed order quantities subject to a tolerance of plus or minus two percent (±2%) on cut-and-sew apparel.

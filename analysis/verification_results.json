@@ -1,0 +1,74 @@
+{
+  "activity": "Source data verification; actual project assistant tests remain NOT RUN",
+  "shipment_rows": 96,
+  "unique_POs": 96,
+  "received": 80,
+  "in_transit": 16,
+  "late_received": 57,
+  "network_late_rate_pct": 71.25,
+  "song_received": 12,
+  "song_late": 12,
+  "song_late_days_sum": 145,
+  "song_average_delay": 12.083333333333334,
+  "song_delay_range": [
+    7,
+    19
+  ],
+  "song_planned_lead_times": [
+    65
+  ],
+  "song_actual_lead_days_sum": 925,
+  "song_mean_actual_lead_days": 77.08333333333333,
+  "catalog_rows": 8,
+  "launch_SKUs": 4,
+  "launch_units": 4600,
+  "launch_merchandise_cost": 110000.0,
+  "launch_potential_retail_value": 287800.0,
+  "implied_catalog_targets": {
+    "GT-TEE-01": "2026-10-12",
+    "GT-SHT-02": "2026-10-12",
+    "GT-JOG-03": "2026-10-12",
+    "GT-HOD-04": "2026-10-12"
+  },
+  "denver_PO_in_history": false,
+  "has_defect_field": false,
+  "suppliers": [
+    {
+      "supplier": "Andes Knitworks",
+      "total": 23,
+      "received": 23,
+      "in_transit": 0,
+      "late": 12,
+      "late_rate_pct": 52.17391304347826,
+      "mean_days_late": 0.5217391304347826
+    },
+    {
+      "supplier": "Delta Organics",
+      "total": 32,
+      "received": 28,
+      "in_transit": 4,
+      "late": 16,
+      "late_rate_pct": 57.14285714285714,
+      "mean_days_late": 0.75
+    },
+    {
+      "supplier": "Mekong Textile Co.",
+      "total": 26,
+      "received": 17,
+      "in_transit": 9,
+      "late": 17,
+      "late_rate_pct": 100.0,
+      "mean_days_late": 6.9411764705882355
+    },
+    {
+      "supplier": "Song Hong Apparel",
+      "total": 15,
+      "received": 12,
+      "in_transit": 3,
+      "late": 12,
+      "late_rate_pct": 100.0,
+      "mean_days_late": 12.083333333333334
+    }
+  ],
+  "row_consistency_issues": []
+}
