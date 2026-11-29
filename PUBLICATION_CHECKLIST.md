@@ -23,7 +23,11 @@ Repository: https://github.com/kkapinga-hash/greenthreads-operations-assistant
 
 Earlier anonymous HTTP checks returned 200 for the homepage, README, source-checked instructions, representative knowledge files and the response-log template. Later existing D2/D3/D4 pages were also accessible anonymously. No private/incognito browser is claimed; these checks used no GitHub credentials or session cookies.
 
-Final-file access check after this update: PENDING AT DOCUMENT PREPARATION; to be recorded after publication.
+Final anonymous access check: November 28, 2026, 8:48 p.m. EST (America/Indianapolis).
+
+The homepage, WRITEUP.md, complete test log, break-testing notes, v3 instructions, A5 retest and R3 retest all returned HTTP 200 with expected content and no sign-in requirement. The requests used no GitHub credentials or session cookies. No private/incognito browser is claimed.
+
+All 39 published file blobs matched the validated local bytes; Markdown file links resolved. The original v3 instruction bytes were preserved, and the superseded reflection draft was replaced by WRITEUP.md. The private combined knowledge bundle was not added to this public repository.
 
 ## Final scope
 
