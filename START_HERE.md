@@ -11,13 +11,13 @@ The separate case brief is unavailable. That gap is documented. Use the availabl
 
 ## What still needs to happen
 
-The files have been published at https://github.com/kkapinga-hash/greenthreads-operations-assistant. The ChatGPT project setup has not been verified. Actual project tests, a revision tied to observed testing, and the final reflection are still pending. See PUBLICATION_CHECKLIST.md for access-verification results. Do not submit this preparation package as if all assignment steps have been completed.
+The files have been published at https://github.com/kkapinga-hash/greenthreads-operations-assistant. The ChatGPT project **GreenThreads Operations** is visible in the supplied screenshot. Its instructions and knowledge uploads have not yet been verified. Actual project tests, a revision tied to observed testing, and the final reflection are still pending. See PUBLICATION_CHECKLIST.md for access-verification results. Do not submit this preparation package as if all assignment steps have been completed.
 
-## 1. Create your ChatGPT project
+## 1. Configure your existing ChatGPT project
 
 1. Download and extract the ZIP. On a Chromebook, open it in Files and use Extract all if offered.
-2. In your Campus ChatGPT Edu account, open Projects in the sidebar and select the plus button/New project.
-3. Name it: GreenThreads Operations — Supplier & Inbound Risk Assistant.
+2. In your Campus ChatGPT Edu account, open the existing GreenThreads Operations project.
+3. Keep this project; a second project is not needed.
 4. Open the project's three-dot menu, then Project settings. Copy the contents of instructions/PROJECT_INSTRUCTIONS_v1_BASELINE.md into its instructions and save.
 5. Upload the ten files inside knowledge/ and knowledge/prior_homework/: the source register, four original source text files, two CSVs, and three prior-homework DOCX files. Upload the files themselves, not the ZIP. Include the correction note so earlier unsupported claims are disclosed.
 6. Keep the test answer key, actual-response log, reflection, and verification report outside project knowledge during testing. They are documentation and checking materials.

@@ -2,7 +2,7 @@
 
 The preparation files are published. All unchecked steps below are still pending; publication does not establish that the assistant has been built or tested.
 
-- [ ] Created the named project in my own Campus ChatGPT Edu account.
+- [x] Created the GreenThreads Operations project; its existence is confirmed in the supplied screenshot.
 - [ ] Uploaded available knowledge files and disclosed the unavailable case brief.
 - [ ] Saved the actual instructions used.
 - [ ] Ran four realistic work prompts and saved complete responses.
@@ -27,4 +27,9 @@ The preparation files are published. All unchecked steps below are still pending
 - Knowledge files opened: D2_OPS-04_Receiving_SOP.txt and GT_Ops_Inbound_Shipments.csv; HTTP 200 with expected file content.
 - Instructions opened: PROJECT_INSTRUCTIONS_v2_SOURCE_CHECKED.md; HTTP 200 with expected file content.
 - Test-log template opened: tests/ACTUAL_RESPONSES.md; HTTP 200 with its NOT RUN status visible. This verifies access, not assistant performance.
-- Any issue and resolution: No access issue in these checks. Project setup, actual response testing, the test-driven revision, and the final reflection still need completion.
+- Any issue and resolution: No access issue in these checks. Instruction installation, knowledge uploads, actual response testing, the test-driven revision, and the final reflection still need completion.
+
+## Project setup evidence
+
+- The supplied screenshot shows an existing project named GreenThreads Operations and no chats yet.
+- Instructions, source uploads, model settings, and actual project responses have not yet been confirmed. The screenshot does not establish those steps.
