@@ -13,6 +13,28 @@
 - [Submission and use guide](START_HERE.md)
 - [Publication evidence](PUBLICATION_CHECKLIST.md)
 
+## Quarter Portfolio — Executive Brief + HW#1–HW#4
+
+This repository now presents the quarter as one Operations story, from workflow design through document intelligence, data analysis, and custom-assistant testing.
+
+### Start here
+
+- [Executive Brief — Denver Store #13](PORTFOLIO/EXECUTIVE_BRIEF.md) — the portfolio-ready decision brief for Marcus Vance and Jennifer Morales.
+- [HW#1 — Functional / AI Opportunity Brief](PORTFOLIO/HW1_Functional_Brief.md) — Operations workflow, AI opportunity ranking, and guardrails.
+- [HW#2 — Document Intelligence](PORTFOLIO/HW2_Document_Intelligence.md) — cross-source reconciliation of PO SH-2291 and launch-readiness constraints.
+- [HW#3 — Data Recommendation](PORTFOLIO/HW3_Data_Recommendation.md) — verified supplier-risk findings, options, and mitigation economics.
+- [HW#4 — Custom Assistant](PORTFOLIO/HW4_Custom_Assistant.md) — actual testing, failures, instruction changes, retesting, and governance.
+
+### Executive throughline
+
+**Problem:** fragmented operational evidence can hide launch risk.
+
+**AI-enabled approach:** use AI for extraction, comparison, scenario math, exception detection, and drafting inside a defined Operations workflow.
+
+**Human judgment:** verify evidence, reconcile contradictions, approve spend and routing, and retain accountability for supplier, ERP, inventory-release, and personnel decisions.
+
+**Portfolio message:** AI makes the analysis faster; the analyst makes the decision defensible.
+
 ## Purpose and everyday use
 
 The existing ChatGPT project is named **GreenThreads Operations**. It supports an existing employee reviewing historical supplier performance, comparing inbound documents, and drafting follow-ups and handoffs. It continues the Operations work from HW#1–HW#3. No new corporate hire or dedicated AI operator is assumed.
